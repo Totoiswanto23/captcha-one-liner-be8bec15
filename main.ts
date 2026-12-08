@@ -11,11 +11,12 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // The line, in the CAPTCHA's own voice: fake-polite greeting, suspicion
 // (straight-line mouse movement), a smug little bit of power (do the
-// grid again), and the sting in the tail — wobble a little.
+// grid again — the "again" is the petty sting), and the twist in the
+// tail — wobble a little.
 const MAX_CHARS = 200;
 
 const LINE =
-  'Hello, human. Your mouse moved in a perfect straight line, which no human has ever done. Please select all the traffic lights, and this time, wobble a little.';
+  'Hello, human. Your mouse moved in a perfect straight line, which no human has ever done. Please select all the traffic lights again, and this time, wobble a little.';
 
 if (LINE.length < 1 || LINE.length > MAX_CHARS || LINE.includes('\n')) {
   console.error(`entry line must be a single line of 1-${MAX_CHARS} chars`);
